@@ -1,0 +1,191 @@
+[
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "Why is retrieving a fixed number of documents for every query a weakness, and how does Self-RAG avoid it?",
+    "evidence": [
+      "indiscriminately retrieving and incorporating a fixed number of retrieved passages",
+      "common RAG approaches retrieve passages indiscriminately"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "literal",
+    "question": "What are reflection tokens and what two categories are they divided into?",
+    "evidence": [
+      "Reflection tokens are categorized into retrieval and critique tokens"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "How does the model signal whether it needs to look something up before continuing its output?",
+    "evidence": [
+      "{yes, no, continue}",
+      "Decides when to retrieve with"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "How does the model label whether a generated sentence is backed up by the retrieved text?",
+    "evidence": [
+      "fully supported, partially supported, no support"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "How is the overall usefulness of a response graded?",
+    "evidence": [
+      "{5, 4, 3, 2, 1}",
+      "is a useful response to x"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "Who or what annotates the training corpus with the special tokens, and at what stage?",
+    "evidence": [
+      "are inserted offline into the original corpus by a trained critic model"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "When choosing between candidate continuations, how are they ranked?",
+    "evidence": [
+      "weighted linear sum of the reflection token probabilities"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "literal",
+    "question": "What model sizes were used for Self-RAG?",
+    "evidence": [
+      "7B and 13B parameters"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "At what granularity does generation and critique happen in the experiments?",
+    "evidence": [
+      "we treat one sentence as a segment"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "literal",
+    "question": "Which baselines does Self-RAG outperform?",
+    "evidence": [
+      "outperforms ChatGPT and retrieval-augmented Llama2-chat",
+      "outperforms retrieval-augmented ChatGPT on four tasks"
+    ]
+  },
+  {
+    "paper": "self-rag",
+    "type": "paraphrased",
+    "question": "Why can a Self-RAG model be adapted to different tasks without retraining?",
+    "evidence": [
+      "makes the LM controllable during the inference phase"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "What are the two sources of knowledge in RAG, one stored in the model weights and one external?",
+    "evidence": [
+      "dense vector index of Wikipedia"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "Does RAG have to use one set of retrieved documents for the whole output, or can it switch as it generates?",
+    "evidence": [
+      "conditions on the same retrieved passages across the whole generated sequence",
+      "different passages per token"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "What encoder design does the retrieval component follow?",
+    "evidence": [
+      "DPR follows a bi-encoder architecture"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "literal",
+    "question": "How does the generator use the retrieved documents to produce output?",
+    "evidence": [
+      "then conditions on these latent documents together with the input"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "Since the document that helped is never observed, how is it handled when computing the output probability?",
+    "evidence": [
+      "marginalize the latent documents with a top-K approximation"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "If facts about the world change, what can be done to keep the model current?",
+    "evidence": [
+      "can be replaced to update the"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "literal",
+    "question": "How did RAG compare to a BART baseline on knowledge-intensive generation?",
+    "evidence": [
+      "more factual, specific, and diverse than a BART baseline"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "How competitive is RAG on fact checking compared with specialised pipelines?",
+    "evidence": [
+      "within 4.3% of"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "What are the weaknesses of storing all of a model's knowledge in its parameters?",
+    "evidence": [
+      "cannot easily expand or revise their memory"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "literal",
+    "question": "How can RAG be applied to sequence classification tasks?",
+    "evidence": [
+      "considering the target class as a target sequence of length one"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "paraphrased",
+    "question": "How do the authors characterise tasks that need an external knowledge source?",
+    "evidence": [
+      "could not reasonably be expected to perform without access to an external knowledge source"
+    ]
+  },
+  {
+    "paper": "rag",
+    "type": "literal",
+    "question": "Which earlier models combined masked language models with a differentiable retriever, and what were they limited to?",
+    "evidence": [
+      "two recently introduced models that combine masked language models"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+Python is a popular, high-level programming language known for its simple, English-like syntax. Created by Guido van Rossum and released in 1991, it is designed to be easy to read and write, making it one of the best languages for beginners.
+
+Why Learn Python?
+
+• Readable syntax. Python requires fewer lines of code than languages like C++ or Java, and it uses whitespace indentation instead of curly braces {} to organize code blocks.
+• Versatile applications. It is widely used in web development, data analysis, artificial intelligence (AI), machine learning, and task automation.
+• Cross-platform support. Python runs seamlessly across Windows, macOS, and Linux.
+• Massive ecosystem. You get access to thousands of free, pre-built libraries and frameworks so you do not have to build everything from scratch.
